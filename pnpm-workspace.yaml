@@ -11,6 +11,7 @@ minimumReleaseAgeExclude:
   - electron@42.4.0
   - '@vue/language-core@3.3.8'
   - vue-tsc@3.3.8
+  - prettier@3.10.3
 onlyBuiltDependencies:
   - electron
   - electron-winstaller
